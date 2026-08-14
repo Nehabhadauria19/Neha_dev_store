@@ -1,0 +1,210 @@
+<section class="sec" id="combos" data-scene="3">
+  <div class="wrap">
+    <div class="panel-head rv">
+      <span class="kicker">{{ section.settings.kicker }}</span>
+      <h2 class="d2" style="margin-top:12px">{{ section.settings.heading }}</h2>
+      <p class="lede" style="margin:12px auto 0">{{ section.settings.text }}</p>
+    </div>
+  </div>
+  <div class="comborail">
+    {% for block in section.blocks %}
+      {% if block.type == 'combo' %}
+        <article class="glass combo {% if block.settings.is_featured %}hero-combo{% endif %} rv" {{ block.shopify_attributes }}>
+          <div class="tray">
+            {% if block.settings.save_text != blank %}
+              <span class="save">{{ block.settings.save_text }}</span>
+            {% endif %}
+            
+            <div class="stack">
+              {% if block.settings.product_1 != blank %}
+                <span class="it">
+                  <span class="pimg" style="background-image:url('{{ block.settings.product_1 | img_url: '200x' }}'); height:66px; width:44px; margin:0 auto 8px; display:block; background-size:contain; background-repeat:no-repeat; background-position:center bottom;"></span>
+                  <span>{{ block.settings.product_1_label }}</span>
+                </span>
+              {% else %}
+                <span class="it"><span class="pimg {{ block.settings.css_1 }}" role="img"></span><span>{{ block.settings.product_1_label }}</span></span>
+              {% endif %}
+              
+              {% if block.settings.product_2_label != blank %}
+                <span class="plus" aria-hidden="true">+</span>
+                {% if block.settings.product_2 != blank %}
+                  <span class="it">
+                    <span class="pimg" style="background-image:url('{{ block.settings.product_2 | img_url: '200x' }}'); height:66px; width:44px; margin:0 auto 8px; display:block; background-size:contain; background-repeat:no-repeat; background-position:center bottom;"></span>
+                    <span>{{ block.settings.product_2_label }}</span>
+                  </span>
+                {% else %}
+                  <span class="it"><span class="pimg {{ block.settings.css_2 }}" role="img"></span><span>{{ block.settings.product_2_label }}</span></span>
+                {% endif %}
+              {% endif %}
+              
+              {% if block.settings.product_3_label != blank %}
+                <span class="plus" aria-hidden="true">+</span>
+                {% if block.settings.product_3 != blank %}
+                  <span class="it">
+                    <span class="pimg" style="background-image:url('{{ block.settings.product_3 | img_url: '200x' }}'); height:66px; width:44px; margin:0 auto 8px; display:block; background-size:contain; background-repeat:no-repeat; background-position:center bottom;"></span>
+                    <span>{{ block.settings.product_3_label }}</span>
+                  </span>
+                {% else %}
+                  <span class="it"><span class="pimg {{ block.settings.css_3 }}" role="img"></span><span>{{ block.settings.product_3_label }}</span></span>
+                {% endif %}
+              {% endif %}
+            </div>
+          </div>
+          
+          <div class="body">
+            <h3>{{ block.settings.title }}</h3>
+            <div class="cnt">{{ block.settings.product_count }} products</div>
+            <p class="inc">{{ block.settings.description }}</p>
+            <div class="prow">
+              <strong>{{ block.settings.price }}</strong>
+              {% if block.settings.compare_at_price != blank %}
+                <s>{{ block.settings.compare_at_price }}</s>
+              {% endif %}
+              {% if block.settings.discount_label != blank %}
+                <em>{{ block.settings.discount_label }}</em>
+              {% endif %}
+            </div>
+            <div class="fine">{{ block.settings.fine_print }}</div>
+            <a class="btn {% if block.settings.is_featured %}btn-primary{% else %}btn-ghost{% endif %}" href="{{ block.settings.button_link | default: '#shop' }}">
+              {{ block.settings.button_label }} 
+              {% if block.settings.is_featured %}
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13m-5-6 6 6-6 6"/></svg>
+              {% endif %}
+            </a>
+          </div>
+        </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <div class="wrap">
+    <div class="swipecue" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13m-5-6 6 6-6 6"/></svg>
+      Swipe for more combos
+    </div>
+    <p class="railnote">{{ section.settings.footer_text }}</p>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Purelane Combos",
+  "settings": [
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "Best value"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Most loved combos"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "Bundles built to tackle specific problems across the house."
+    },
+    {
+      "type": "textarea",
+      "id": "footer_text",
+      "label": "Footer Note",
+      "default": "Tapping \"Shop bundle\" opens the bundle picker with these products already added. You can still swap anything before you pay."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "combo",
+      "name": "Combo",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "is_featured",
+          "label": "Featured (Primary Styling)",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "save_text",
+          "label": "Save Tag Text",
+          "default": "You save ₹398"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Combo Title",
+          "default": "Bathroom deep clean"
+        },
+        {
+          "type": "text",
+          "id": "product_count",
+          "label": "Product Count",
+          "default": "3"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Description",
+          "default": "Includes: Toilet Cleaner, Tap Cleaner & Magic Eraser. A complete bathroom refresh in one box."
+        },
+        {
+          "type": "text",
+          "id": "price",
+          "label": "Price",
+          "default": "₹499"
+        },
+        {
+          "type": "text",
+          "id": "compare_at_price",
+          "label": "Compare at Price",
+          "default": "₹897"
+        },
+        {
+          "type": "text",
+          "id": "discount_label",
+          "label": "Discount Label",
+          "default": "Save ₹398"
+        },
+        {
+          "type": "text",
+          "id": "fine_print",
+          "label": "Fine Print",
+          "default": "Inclusive of all taxes & COD available"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button Label",
+          "default": "Shop bundle"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link"
+        },
+        { "type": "header", "content": "Product 1" },
+        { "type": "image_picker", "id": "product_1", "label": "Image 1" },
+        { "type": "text", "id": "product_1_label", "label": "Label 1", "default": "Kills 99.9% germs" },
+        { "type": "text", "id": "css_1", "label": "CSS Class 1", "default": "p-toilet" },
+        
+        { "type": "header", "content": "Product 2" },
+        { "type": "image_picker", "id": "product_2", "label": "Image 2" },
+        { "type": "text", "id": "product_2_label", "label": "Label 2", "default": "Melts hard water stains" },
+        { "type": "text", "id": "css_2", "label": "CSS Class 2", "default": "p-tap" },
+
+        { "type": "header", "content": "Product 3" },
+        { "type": "image_picker", "id": "product_3", "label": "Image 3" },
+        { "type": "text", "id": "product_3_label", "label": "Label 3" },
+        { "type": "text", "id": "css_3", "label": "CSS Class 3" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Purelane Combos"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,115 @@
+<section class="sec revband" id="reviews" data-scene="1">
+  <div class="wrap">
+    <div class="revhead rv">
+      <span class="kicker">{{ section.settings.kicker }}</span>
+      <span class="agg"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>{{ section.settings.rating }}</b> {{ section.settings.reviews_count }}</span>
+      <span class="agg">{{ section.settings.loved_by }}</span>
+    </div>
+  </div>
+  <div class="revrail rv" aria-label="Customer reviews">
+    <div class="revtrack">
+      {% for block in section.blocks %}
+        <article class="glass-2 rcard" {{ block.shopify_attributes }}>
+          <div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <h5>{{ block.settings.title }}</h5>
+          <p>{{ block.settings.text }}</p>
+          <div class="who">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            <b>{{ block.settings.author }}</b>
+            <span>&middot; {{ block.settings.product_name }}</span>
+          </div>
+        </article>
+      {% endfor %}
+      
+      <!-- Duplicate blocks for infinite marquee effect if enough blocks exist -->
+      {% for block in section.blocks %}
+        <article class="glass-2 rcard" aria-hidden="true">
+          <div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <h5>{{ block.settings.title }}</h5>
+          <p>{{ block.settings.text }}</p>
+          <div class="who">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>
+            <b>{{ block.settings.author }}</b>
+            <span>&middot; {{ block.settings.product_name }}</span>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Purelane Reviews",
+  "settings": [
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "That's what they said"
+    },
+    {
+      "type": "text",
+      "id": "rating",
+      "label": "Average Rating",
+      "default": "4.8"
+    },
+    {
+      "type": "text",
+      "id": "reviews_count",
+      "label": "Reviews Count Text",
+      "default": "from 8,000+ reviews"
+    },
+    {
+      "type": "text",
+      "id": "loved_by",
+      "label": "Loved By Text",
+      "default": "Loved by <b>12 lakh+</b> homes"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Review Title",
+          "default": "Works like a charm"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Review Text",
+          "default": "Finally an eco option that cleans as well as the chemical detergent I used for years, and it smells better."
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author Name",
+          "default": "Anita"
+        },
+        {
+          "type": "text",
+          "id": "product_name",
+          "label": "Product Name",
+          "default": "Laundry detergent"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Purelane Reviews",
+      "blocks": [
+        { "type": "review", "settings": { "title": "Works like a charm", "author": "Anita", "product_name": "Laundry detergent" } },
+        { "type": "review", "settings": { "title": "Best dishwash ever", "author": "Priya", "product_name": "Dishwash gel" } },
+        { "type": "review", "settings": { "title": "Great product", "author": "Sunita", "product_name": "Liquid handwash" } },
+        { "type": "review", "settings": { "title": "Dog friendly", "author": "Rohit S.", "product_name": "Floor cleaner" } },
+        { "type": "review", "settings": { "title": "Sparkling taps again", "author": "Verified buyer", "product_name": "Tap cleaner" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,183 @@
+<section class="sec" id="bundles" data-scene="3">
+  <div class="wrap">
+    <div class="glass sec-pad rv" style="margin-bottom:16px">
+      <div class="panel-head" style="margin-bottom:0">
+        <span class="kicker">{{ section.settings.kicker }}</span>
+        <h2 class="d2" style="margin-top:12px">{{ section.settings.heading }}</h2>
+        <p class="lede" style="margin:0 auto">{{ section.settings.text }}</p>
+      </div>
+    </div>
+    <div class="tiers">
+      {% for block in section.blocks %}
+        <article class="glass tier {% if block.settings.is_best %}best{% endif %} rv" {{ block.shopify_attributes }}>
+          <span class="tag">{{ block.settings.tag }}</span>
+          
+          <div class="tierpix" aria-hidden="true">
+            {% if block.settings.image_1 != blank %}
+              <img src="{{ block.settings.image_1 | img_url: '150x' }}" class="pimg" style="object-fit:contain; max-height:100%; width:auto;" alt="">
+            {% else %}
+              <span class="pimg {{ block.settings.css_1 }}" role="img"></span>
+            {% endif %}
+            
+            {% if block.settings.image_2 != blank or block.settings.css_2 != blank %}
+              {% if block.settings.image_2 != blank %}
+                <img src="{{ block.settings.image_2 | img_url: '150x' }}" class="pimg" style="object-fit:contain; max-height:100%; width:auto;" alt="">
+              {% else %}
+                <span class="pimg {{ block.settings.css_2 }}" role="img"></span>
+              {% endif %}
+            {% endif %}
+            
+            {% if block.settings.image_3 != blank or block.settings.css_3 != blank %}
+              {% if block.settings.image_3 != blank %}
+                <img src="{{ block.settings.image_3 | img_url: '150x' }}" class="pimg" style="object-fit:contain; max-height:100%; width:auto;" alt="">
+              {% else %}
+                <span class="pimg {{ block.settings.css_3 }}" role="img"></span>
+              {% endif %}
+            {% endif %}
+          </div>
+          
+          <div class="qty">{{ block.settings.quantity }}<small>Products</small></div>
+          <div class="price">{{ block.settings.price }} <s>{{ block.settings.compare_at_price }}</s></div>
+          <p class="body-s" style="font-size:12px">{{ block.settings.price_per_item }}</p>
+          
+          <ul>
+            {% if block.settings.bullet_1 != blank %}
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>{{ block.settings.bullet_1 }}</li>
+            {% endif %}
+            {% if block.settings.bullet_2 != blank %}
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>{{ block.settings.bullet_2 }}</li>
+            {% endif %}
+            {% if block.settings.bullet_3 != blank %}
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 13 4 4L19 7"/></svg>{{ block.settings.bullet_3 }}</li>
+            {% endif %}
+          </ul>
+          
+          <a class="btn {% if block.settings.is_best %}btn-primary{% else %}btn-ghost{% endif %}" href="{{ block.settings.button_link | default: '#shop' }}">
+            {{ block.settings.button_label }}
+            {% if block.settings.is_best %}
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13m-5-6 6 6-6 6"/></svg>
+            {% endif %}
+          </a>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Purelane Bundles",
+  "settings": [
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "Build your bundle"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "One box. Every room."
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text",
+      "default": "Mix and match across kitchen, laundry, home and skin. One flat price, no code needed, free shipping either way."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "tier",
+      "name": "Bundle Tier",
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "is_best",
+          "label": "Is Most Popular (Primary Style)",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "tag",
+          "label": "Tag",
+          "default": "Starter"
+        },
+        {
+          "type": "text",
+          "id": "quantity",
+          "label": "Quantity (Large Number)",
+          "default": "2"
+        },
+        {
+          "type": "text",
+          "id": "price",
+          "label": "Price",
+          "default": "₹349"
+        },
+        {
+          "type": "text",
+          "id": "compare_at_price",
+          "label": "Compare at Price",
+          "default": "₹598"
+        },
+        {
+          "type": "text",
+          "id": "price_per_item",
+          "label": "Price per Item Text",
+          "default": "Flat ₹174 per product"
+        },
+        {
+          "type": "text",
+          "id": "bullet_1",
+          "label": "Bullet Point 1",
+          "default": "Pick any two products"
+        },
+        {
+          "type": "text",
+          "id": "bullet_2",
+          "label": "Bullet Point 2",
+          "default": "Free shipping across India"
+        },
+        {
+          "type": "text",
+          "id": "bullet_3",
+          "label": "Bullet Point 3"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Button Label",
+          "default": "Build this box"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link"
+        },
+        {
+          "type": "header",
+          "content": "Preview Images"
+        },
+        { "type": "image_picker", "id": "image_1", "label": "Image 1" },
+        { "type": "text", "id": "css_1", "label": "Fallback CSS 1", "default": "p-combo2" },
+        { "type": "image_picker", "id": "image_2", "label": "Image 2" },
+        { "type": "text", "id": "css_2", "label": "Fallback CSS 2" },
+        { "type": "image_picker", "id": "image_3", "label": "Image 3" },
+        { "type": "text", "id": "css_3", "label": "Fallback CSS 3" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Purelane Bundles",
+      "blocks": [
+        { "type": "tier", "settings": { "tag": "Starter", "quantity": "2", "price": "₹349", "compare_at_price": "₹598", "is_best": false } },
+        { "type": "tier", "settings": { "tag": "Most popular", "quantity": "3", "price": "₹499", "compare_at_price": "₹897", "is_best": true } },
+        { "type": "tier", "settings": { "tag": "Full House", "quantity": "5", "price": "₹799", "compare_at_price": "₹1,495", "is_best": false } }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,13 @@
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "purelane_footer": {
+      "type": "purelane-footer",
+      "settings": {}
+    }
+  },
+  "order": [
+    "purelane_footer"
+  ]
+}

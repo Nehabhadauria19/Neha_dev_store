@@ -1,0 +1,314 @@
+{
+  "sections": {
+    "purelane_hero": {
+      "type": "purelane-hero",
+      "blocks": {
+        "badge_1": { "type": "badge", "settings": { "title": "Plant<br>powered" } },
+        "badge_2": { "type": "badge", "settings": { "title": "Safe for<br>kids & pets" } },
+        "badge_3": { "type": "badge", "settings": { "title": "Zero harsh<br>chemicals" } },
+        "slide_1": { "type": "product_slide", "settings": { "label": "Single bottle", "price": "&#8377;200", "compare_at_price": "&#8377;299", "discount_label": "33% off", "css_class_1": "p-kbtl" } },
+        "slide_2": { "type": "product_slide", "settings": { "label": "Any 2 products", "price": "&#8377;349", "compare_at_price": "&#8377;598", "discount_label": "Save &#8377;249", "css_class_1": "p-tbtl", "css_class_2": "p-kbtl" } },
+        "slide_3": { "type": "product_slide", "settings": { "label": "Any 3 products", "price": "&#8377;499", "compare_at_price": "&#8377;897", "discount_label": "Save &#8377;398", "css_class_1": "p-tbtl", "css_class_2": "p-mbtl", "css_class_3": "p-kbtl" } }
+      },
+      "block_order": [
+        "badge_1",
+        "badge_2",
+        "badge_3",
+        "slide_1",
+        "slide_2",
+        "slide_3"
+      ],
+      "settings": {
+        "heading": "Home care that's<br>safe for everyone.",
+        "subheading": "Plant-based formulas. No harsh chemicals.<br>Made in India."
+      }
+    },
+    "purelane_reviews": {
+      "type": "purelane-reviews",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "title": "Works like a charm",
+            "text": "Finally an eco option that cleans as well as the chemical detergent I used for years, and it smells better.",
+            "author": "Anita",
+            "product": "Laundry detergent"
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "title": "Best dishwash ever",
+            "text": "Our old dishwash left my help with dry, cracked skin. That stopped completely after we switched.",
+            "author": "Priya",
+            "product": "Dishwash gel"
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "title": "Great product, great packaging",
+            "text": "Very soft on hands with a lovely fragrance, and it feels good to be using far less plastic.",
+            "author": "Sunita",
+            "product": "Liquid handwash"
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3"
+      ],
+      "settings": {
+        "kicker": "That's what they said",
+        "rating": "4.8",
+        "homes": "12 lakh+"
+      }
+    },
+    "purelane_ingredients": {
+      "type": "purelane-ingredients",
+      "blocks": {
+        "ing_1": {
+          "type": "ingredient",
+          "settings": {
+            "title": "Coconut",
+            "description": "Plant-derived cleansers that lift grease",
+            "svg_code": "<svg viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"#ece6f7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"62\" r=\"25\"/><path d=\"M31 53c9-6 29-6 38 0\" stroke=\"#f0a03c\"/><path d=\"M41 63c4 8 14 8 18 0\" opacity=\".55\"/><path d=\"M50 37V25\"/><path d=\"M50 27C42 18 30 16 21 21c5 10 17 13 29 6Z\" stroke=\"#f0a03c\"/><path d=\"M50 27c8-9 20-11 29-6-5 10-17 13-29 6Z\" stroke=\"#f0a03c\"/></svg>"
+          }
+        },
+        "ing_2": {
+          "type": "ingredient",
+          "settings": {
+            "title": "Orange peel",
+            "description": "Natural degreaser and fresh citrus lift",
+            "svg_code": "<svg viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"#ece6f7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"45\" cy=\"58\" r=\"23\"/><path d=\"M45 35v46M22 58h46\" opacity=\".4\"/><path d=\"M29 42 61 74M61 42 29 74\" opacity=\".26\"/><path d=\"M62 28c13-1 20 10 15 20-4 8-15 9-19 2\" stroke=\"#f0a03c\"/><path d=\"M45 34c-3-8 2-15 10-16 1 9-3 15-10 16Z\" stroke=\"#f0a03c\"/></svg>"
+          }
+        },
+        "ing_3": {
+          "type": "ingredient",
+          "settings": {
+            "title": "Soap nut",
+            "description": "A traditional plant foaming agent",
+            "svg_code": "<svg viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"#ece6f7\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"36\" cy=\"66\" r=\"16\"/><circle cx=\"64\" cy=\"69\" r=\"14\"/><circle cx=\"50\" cy=\"43\" r=\"14\"/><path d=\"M50 29V17\"/><path d=\"M50 21c-8-8-18-8-23-2 7 8 17 10 23 2Z\" stroke=\"#f0a03c\"/><path d=\"M31 60a5 5 0 0 1 4-4\" opacity=\".6\"/><path d=\"M46 38a5 5 0 0 1 4-4\" opacity=\".6\"/></svg>"
+          }
+        }
+      },
+      "block_order": [
+        "ing_1",
+        "ing_2",
+        "ing_3"
+      ],
+      "settings": {
+        "heading": "Sourced from nature"
+      }
+    },
+    "purelane_pillars": {
+      "type": "purelane-pillars",
+      "blocks": {
+        "pil_1": {
+          "type": "pillar",
+          "settings": {
+            "title": "Less scrubbing",
+            "description": "A foaming formulation. The foam clings to grease and lifts it, so you wipe instead of scrub.",
+            "svg_code": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"8\" cy=\"8.5\" r=\"3.2\"/><circle cx=\"16.4\" cy=\"6.6\" r=\"2.2\"/><circle cx=\"15\" cy=\"13\" r=\"2.8\"/><circle cx=\"8.6\" cy=\"15.6\" r=\"2.1\"/><path d=\"M4 21h16\"/></svg>",
+            "button_label": "Learn more"
+          }
+        },
+        "pil_2": {
+          "type": "pillar",
+          "settings": {
+            "title": "Clean ingredients",
+            "description": "No sulphates, no chlorine, no synthetic fragrance. Nothing on the label you would not want near your food.",
+            "svg_code": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3 4.5 6v6.2c0 4.3 3.1 7.6 7.5 8.8 4.4-1.2 7.5-4.5 7.5-8.8V6L12 3Z\"/><path d=\"m9 12 2.2 2.2L15.4 10\"/></svg>",
+            "button_label": "Learn more"
+          }
+        }
+      },
+      "block_order": [
+        "pil_1",
+        "pil_2"
+      ],
+      "settings": {}
+    },
+    "purelane_proof": {
+      "type": "purelane-proof",
+      "settings": {
+        "kicker": "Why it works",
+        "heading": "Tough on grime.<br>Gentle on everything else.",
+        "text": "Every formula is built on plant-derived cleansers and essential oils. It behaves exactly like the cleaner you are used to, minus the things you never signed up for.",
+        "button_label": "See the ingredient list"
+      }
+    },
+    "purelane_combos": {
+      "type": "purelane-combos",
+      "blocks": {
+        "combo_1": {
+          "type": "combo",
+          "settings": {
+            "title": "Kitchen essentials",
+            "description": "Includes: Foaming Kitchen Cleaner, Dishwash Gel & Tap Cleaner.",
+            "price": "₹499",
+            "compare_at": "₹897",
+            "save_amount": "₹398",
+            "products_count": "3 products",
+            "tag": "Most popular"
+          }
+        },
+        "combo_2": {
+          "type": "combo",
+          "settings": {
+            "title": "Complete home bundle",
+            "description": "Includes: Kitchen Cleaner, Laundry Detergent, Floor Cleaner, Toilet Cleaner & Handwash.",
+            "price": "₹799",
+            "compare_at": "₹1,495",
+            "save_amount": "₹696",
+            "products_count": "5 products",
+            "tag": "Best value",
+            "is_hero": true
+          }
+        }
+      },
+      "block_order": [
+        "combo_1",
+        "combo_2"
+      ],
+      "settings": {
+        "kicker": "Pre-built to save you money",
+        "heading": "Best selling combos"
+      }
+    },
+    "purelane_bundles": {
+      "type": "purelane-bundles",
+      "blocks": {
+        "bundle_1": {
+          "type": "tier",
+          "settings": {
+            "title": "Starter",
+            "products_count": "2",
+            "price": "₹349",
+            "compare_at": "₹598",
+            "per_product": "Flat ₹174 per product",
+            "feature_1": "Pick any two products",
+            "feature_2": "Free shipping across India"
+          }
+        },
+        "bundle_2": {
+          "type": "tier",
+          "settings": {
+            "title": "Most popular",
+            "products_count": "3",
+            "price": "₹499",
+            "compare_at": "₹897",
+            "per_product": "Flat ₹166 per product",
+            "feature_1": "Pick any three products",
+            "feature_2": "Covers kitchen and laundry",
+            "feature_3": "Free shipping across India",
+            "is_best": true
+          }
+        }
+      },
+      "block_order": [
+        "bundle_1",
+        "bundle_2"
+      ],
+      "settings": {
+        "kicker": "Build your bundle",
+        "heading": "One box. Every room.",
+        "text": "Mix and match across kitchen, laundry, home and skin. One flat price, no code needed, free shipping either way."
+      }
+    },
+    "purelane_shop": {
+      "type": "purelane-shop",
+      "settings": {
+        "kicker": "Bestsellers",
+        "heading": "Loved by 30,000 homes"
+      }
+    },
+    "purelane_whybundles": {
+      "type": "purelane-whybundles",
+      "blocks": {
+        "wb_1": {
+          "type": "benefit",
+          "settings": {
+            "title": "Save up to 45%",
+            "description": "Versus buying the same products separately",
+            "svg_code": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v18\"/><path d=\"M16.5 7.2C15.6 6 14 5.4 12 5.4c-2.4 0-4 1.1-4 2.9 0 2 1.7 2.7 4.2 3.3 2.7.6 4.3 1.4 4.3 3.4 0 1.9-1.7 3.1-4.5 3.1-2.2 0-3.8-.7-4.8-2\"/></svg>"
+          }
+        },
+        "wb_2": {
+          "type": "benefit",
+          "settings": {
+            "title": "One flat price",
+            "description": "No calculators, no comparing carts",
+            "svg_code": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"3.4\"/><path d=\"m8.4 12.2 2.4 2.4 4.8-5\"/></svg>"
+          }
+        }
+      },
+      "block_order": [
+        "wb_1",
+        "wb_2"
+      ],
+      "settings": {}
+    },
+    "purelane_categories": {
+      "type": "purelane-categories",
+      "blocks": {
+        "cat_1": {
+          "type": "category",
+          "settings": {
+            "title": "Kitchen bundle",
+            "description": "Grease, dishes & more",
+            "image_class": "p-kitchen"
+          }
+        },
+        "cat_2": {
+          "type": "category",
+          "settings": {
+            "title": "Bathroom bundle",
+            "description": "Deep clean & disinfect",
+            "image_class": "p-toilet"
+          }
+        }
+      },
+      "block_order": [
+        "cat_1",
+        "cat_2"
+      ],
+      "settings": {}
+    },
+    "purelane_trustbar": {
+      "type": "purelane-trustbar",
+      "blocks": {
+        "trust_1": {
+          "type": "trust_item",
+          "settings": {
+            "text": "Plant derived<br>formulas",
+            "svg_code": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21c0-6.5 3.5-11 8-12.5C20 15 16.5 20 12 21Z\"/><path d=\"M12 21C12 14.5 8.5 10 4 8.5 4 15 7.5 20 12 21Z\"/></svg>"
+          }
+        }
+      },
+      "block_order": [
+        "trust_1"
+      ],
+      "settings": {}
+    },
+    "purelane_signup": {
+      "type": "purelane-signup",
+      "settings": {}
+    }
+  },
+  "order": [
+    "purelane_hero",
+    "purelane_reviews",
+    "purelane_ingredients",
+    "purelane_pillars",
+    "purelane_proof",
+    "purelane_combos",
+    "purelane_bundles",
+    "purelane_shop",
+    "purelane_whybundles",
+    "purelane_categories",
+    "purelane_trustbar",
+    "purelane_signup"
+  ]
+}
